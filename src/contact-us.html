@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مــحصولات</title>
+    <meta content="{زعفران,ردگلد,redgold,فروش زعفران}" name="keywords">
+    <meta name="developer" content="محدثه حدادی">
+    <title>ردگلد</title>
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/solid.css">
+    <link rel="stylesheet" href="assets/css/regular.css">
+    <link rel="stylesheet" href="assets/css/brands.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="
+https://cdn.jsdelivr.net/npm/nouislider@15.8.1/dist/nouislider.min.css
+" rel="stylesheet">
+
+    <link href="assets/css/final.css" rel="stylesheet">
+</head>
+
+<body class="font-Iran-yekan select-none">
+    <section>
+        <nav id="mobile-menu-hide"
+            class="transition-all duration-300 absolute -right-full z-50 text-[--second-color] bg-[--main-color] h-screen w-2/3 sm:w-1/2">
+            <div class="flex flex-col mt-10">
+                <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="index.html">
+                    <span
+                        class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">خانه</span>
+                </a>
+                <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="productions.html">
+                    <span
+                        class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">محصولات</span>
+                </a>
+                <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="contact-us.html">
+                    <span class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">درباره
+                        ما</span>
+                </a>
+                <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="contact-us.html">
+                    <span class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">تماس
+                        با ما</span>
+                </a>
+            </div>
+        </nav>
+        <div class="overlay transition-all duration-300 fixed -left-full  w-full h-full bg-[#efe6fdc5] z-40"></div>
+    </section> <!--همبرگر منو-->
+    <section id="header" class="">
+        <div class="hidden md:block w-[90%] xl:w-[85%] mx-auto py-5"><!--منودسکتاپ-->
+            <header class="w-full flex justify-between items-end z-20 lg:text-sm xl:text-base 2xl:text-lg relative">
+                <div class="flex gap-5 lg:gap-3 items-end">
+                    <a class="xl:w-32 lg:w-36 2xl:w-40" href="index.html" id="logo">
+                        <img class="w-full" alt="ردگلد" src="assets/image/redgold%201.svg">
+                    </a>
+                    <nav>
+                        <div class="flex lg:gap-2 xl:gap-9 xl:text-xl">
+                            <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="index.html">
+                                <span
+                                    class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1]">خانه</span>
+                            </a>
+                            <a class="group/item px-3 font-Iran-yekan-bold text-[--main-color]" href="productions.html">
+                                <span
+                                    class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">محصولات</span>
+                            </a>
+                            <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="contact-us.html">
+                                <span
+                                    class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">درباره
+                                    ما</span>
+                            </a>
+                            <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="contact-us.html">
+                                <span
+                                    class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">تماس
+                                    با ما</span>
+                            </a>
+                        </div>
+                    </nav>
+                </div>
+                <div class="flex gap-5 2xl:gap-8 items-center justify-center">
+                    <div class="mySearchIcon cursor-pointer flex bg-[--second-color] p-3 rounded-lg border-2 border-[--second-color] focus:border-[--main-color] hover:bg-white hover:border-[--main-color] transition-all duration-300"
+                        tabindex="0">
+                        <img src="assets/image/icon/search.svg" alt="">
+
+                        <form action="" class="formInput hidden cursor-pointer transition-all duration-300">
+                            <input class="w-0 bg-[--second-color] search outline-0 transition-all duration-300"
+                                id="searchInput" required>
+                        </form>
+                    </div>
+                    <a href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 rounded-lg hover:border-[--main-color] hover:bg-white transition">
+                        <img src="assets/image/icon/shopping-cart.svg" alt="">
+                    </a>
+                    <a class="hidden lg:block text-center p-3 bg-[--main-color] text-white border-[--main-color] rounded-lg hover:bg-white hover:text-[--main-color] border-2 transition"
+                        href="">
+                        ورود | ثبت نام</a>
+                    <a href="" class="lg:hidden bg-[--second-color] border-2 border-[--second-color] p-3 rounded-lg">
+                        <img src="assets/image/icon/user.svg" alt="">
+                    </a>
+                </div>
+            </header>
+        </div>
+
+        <div class=" md:hidden w-[90%] mx-auto py-5"><!--منو موبایل-->
+            <header class="w-full flex justify-between items-center z-20 lg:text-sm xl:text-base 2xl:text-lg relative">
+                <div class=" flex gap-3 items-end justify-between w-full">
+                    <div id="humburger-menu" href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                        <img class="sm:w-[28px]" src="assets/image/icon/menu.svg" alt="">
+                    </div>
+                    <div href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                        <img class="sm:w-[28px]" src="assets/image/icon/search.svg" alt="">
+                    </div>
+
+                    <a class="" href="index.html" >
+                        <img class="w-full" alt="ردگلد" src="assets/image/redgold%201.svg">
+                    </a>
+                    <a href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                        <img class="sm:w-[28px]" src="assets/image/icon/shopping-cart.svg" alt="">
+                    </a>
+                    <a href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                        <img class="sm:w-[28px]" src="assets/image/icon/user.svg" alt="">
+                    </a>
+                </div>
+            </header>
+        </div>
+    </section>
+    <section>
+        <div class="w-[90%] xl:w-[85%] mx-auto pb-10 pt-14">
+            <div class="flex flex-col-reverse md:flex-row gap-12">
+                <div class="md:w-3/4 lg:w-2/3 flex flex-col gap-10 justify-center">
+                    <h1
+                            class="text-center lg:text-right font-doran-bold  text-2xl sm:text-3xl md:text-3xl xl:text-[42px] lg:p-0">
+                            شرکت تولید زعفران
+                        <strong class="text-red-600"> رِد گُلد</strong></h1>
+                    <p class="text-justify 2xl:text-2xl text-gray-700">
+                        ما از سال ۱۳80 ، با احترام و ارزشی که برای سفره‌های ایرانی قائلیم، توانسته‌ایم زعفران درجه یک را از دل مزارع ایران به تمام شهر‌های کشور و حتی فراتر از مرزهای ایران صادر کنیم؛ و افتخار می‌کنیم که در تمام این سال‌ها، به حفظ کیفیت بالا متعهد بوده‌ایم. زعفران شکوه برای ما فقط یک محصول نیست، بلکه طلای سرخی‌ست که از کیفیت آن به خود می‌بالیم.
+                    </p>
+                </div>
+                <div class="">
+                    <img class="w-full" src="assets/image/zaffron-powder.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="relative overflow-hidden">
+        <img class="moving absolute top-[15%] right-[5%] w-[20%] md:w-[15%]" src="assets/image/fresh-saffron2.png" alt="">
+        <img class="moving absolute bottom-0 left-[5%] w-[20%]" src="assets/image/fresh-saffron.png" alt="">
+        <img class="absolute top-1/3 md:top-1/4 lg:top-[13%] w-full scale-150 md:scale-100" src="assets/image/three-line2.svg" alt="">
+        <div class="w-[90%] xl:w-[85%] mx-auto py-10 relative">
+            <div class="flex flex-col items-center">
+                <h3 class="font-doran-bold text-center text-[--main-color] text-3xl md:text-4xl">
+                    فروشگاه های ما
+                </h3>
+                <div class="relative top-[13%] w-full sm:w-3/4 md:w-2/3">
+                    <img class="w-full" src="assets/image/zaffron-naghshe.png" alt="">
+                    <a href="https://maps.app.goo.gl/Zu7DVNeFbQ2YvJw39" class="absolute w-[16%] top-[10%] left-[12%] hover:-translate-y-1 transition-all duration-300">
+                        <img class="" src="assets/image/location.svg" alt="">
+                    </a>
+                    <a href="https://maps.app.goo.gl/y7cP5Sy5yPHpoydZ6" class="absolute w-[16%] top-[18%] left-[26%] hover:-translate-y-1 transition-all duration-300">
+                        <img src="assets/image/location.svg" alt="">
+                    </a>
+                    <a href="https://maps.app.goo.gl/xuzBeh3RGLuQfwSTA" class="absolute w-[16%] top-[10%] right-1/3 hover:-translate-y-1 transition-all duration-300">
+                        <img src="assets/image/location.svg" alt="">
+                    </a>
+                    <a href="https://maps.app.goo.gl/qvSvdBAKkNJ1LLzq8" class="absolute w-[16%] top-[18%] right-[26%] hover:-translate-y-1 transition-all duration-300">
+                        <img src="assets/image/location.svg" alt="">
+                    </a>
+                    <a href="https://maps.app.goo.gl/pqA3N6Qb2nB8Bo1L7" class="absolute w-[16%] top-[33%] left-[38%] hover:-translate-y-1 transition-all duration-300">
+                        <img src="assets/image/location.svg" alt="">
+                    </a>
+                    <a href="https://maps.app.goo.gl/h8bRVmF5aMRP4Lb29" class="absolute w-[16%] bottom-[31%] right-[35%] hover:-translate-y-1 transition-all duration-300">
+                        <img src="assets/image/location.svg" alt="">
+                    </a>
+                </div>
+            </div>    
+        </div>
+    </section>
+    <section>
+        <div class="w-[90%] xl:w-[85%] mx-auto py-10 flex flex-col gap-24">
+            <h3 class="font-doran-bold text-center text-[--main-color] text-3xl md:text-4xl">
+                تماس با ما
+            </h3>
+            <div class="flex flex-wrap flex-row-reverse justify-center gap-[20%] sm:gap-x-40 gap-y-20 h-full">
+                <div class="flex flex-col gap-3 items-center">
+                    <div class="p-8 bg-[--second-color] rounded-full">
+                    <img class="w-14" src="assets/image/icon/call.svg" alt="">
+                    </div>
+                    <h6>شماره تماس</h6>
+                     <h6 class="text-sm">۰۹۹۴۴۵۹۳۵۰۱</h6>
+                </div>
+                <div class="flex flex-col gap-3 items-center md:translate-x-1/4">
+                    <div class="p-8 bg-[--second-color] rounded-full">
+                        <img class="w-14" src="assets/image/icon/sms.svg" alt="">
+                    </div>
+                    <h6>ایــمیل</h6>
+                        <h6 class="text-sm">Redgold@gmail.com</h6>
+                </div>
+                <div class=" flex flex-col gap-3 items-center">
+                    <div class="p-8 bg-[--second-color] rounded-full">
+                    <img class="w-14" src="assets/image/icon/location.svg" alt="">
+                    </div>
+                    <h6>آدرس</h6>
+                    <h6 class="text-sm">تهران ، سعادت آباد ، خیابان ششم</h6>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="relative">
+            <div class="mt-24">
+                <a class="z-20 absolute right-1/2 -top-10 translate-x-1/2 bg-[--main-color] w-16 h-16 flex items-center justify-center rounded-full hover:scale-105 hover:shadow-[#2a006460] hover:shadow-item transition-all duration-300"
+                   href="#">
+                    <img src="assets/image/icon/arrow-up.svg" alt="">
+                </a>
+                <span
+                        class="absolute right-1/2 -top-[62px] translate-x-1/2 bg-white z-10 inline-block w-20 h-24 rounded-full"></span>
+                <div class="flex gap-10 absolute left-0 w-full h-full -z-10">
+                    <div class="absolute right-1/2 translate-x-1/2 w-16 h-full bg-[--second-color]"></div>
+                    <div class="w-1/2 rounded-t-[50px] bg-[--second-color]"></div>
+                    <div class="w-1/2 rounded-t-[50px] bg-[--second-color]"></div>
+                </div>
+            </div>
+            <div class="w-[90%] xl:w-[85%] mx-auto pb-8 pt-20 text-[--main-color] z-10">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-start gap-10">
+                    <div class="flex flex-col gap-5 items-center lg:items-start">
+                        <img class="w-1/2" src="assets/image/redgold 1.svg" alt="">
+                        <p class="leading-6 text-sm text-justify">رد گــلد تأمین ، تولید و عرضه محصولات غذایـــی ایــمن
+                            و با کیفیت
+                            با هدف سلامت مـصرف ‌کنندگــان و ارتقــای رقابــت‌ پذیـــری در سطح جـــهانی ، ضمن رعایـــت
+                            اصـــول اخلاق حرفــه‌ای و ارزش‌ آفریــنی برای مشتــریان و سایر ذی ‌نفعان خود می‌داند.</p>
+                    </div>
+                    <div class="flex flex-wrap h-full">
+                        <div class="basis-1/2 sm:basis-full flex gap-3 items-center lg:items-start">
+                            <img src="assets/image/icon/call.svg" alt="">
+                            <div class=" ">
+                                <h6>شماره تماس</h6>
+                                <h6 class="text-sm">۰۹۹۴۴۵۹۳۵۰۱</h6>
+                            </div>
+                        </div>
+                        <div class="basis-1/2 sm:basis-full flex gap-3 items-center lg:items-start">
+                            <img src="assets/image/icon/sms.svg" alt="">
+                            <div class="">
+                                <h6>ایــمیل</h6>
+                                <h6 class="text-sm">Redgold@gmail.com</h6>
+                            </div>
+                        </div>
+                        <div class="basis-full flex gap-3 items-center lg:items-start justify-center sm:justify-start">
+                            <img src="assets/image/icon/location.svg" alt="">
+                            <div class="">
+                                <h6>آدرس</h6>
+                                <h6 class="text-sm">تهران ، سعادت آباد ، خیابان ششم</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-evenly lg:justify-between">
+                        <div class="flex flex-col items-center gap-5">
+                            <h6 class="font-Iran-yekan-bold">لینک های مهم</h6>
+                            <ul class="flex flex-col gap-5 items-center">
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="index.html">خانه</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="productions.html">محصولات</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full" href="contact-us.html">تماس با ما</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full" href="contact-us.html">درباره ما</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="flex flex-col items-center gap-5">
+                            <h6 class="font-Iran-yekan-bold">دسترسی سریع</h6>
+                            <ul class="flex flex-col gap-5 items-center">
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="index.html">خانه</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="productions.html">محصولات</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="contact-us.html">تماس با ما</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="contact-us.html">درباره ما</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-5 justify-center items-center basis-full">
+                        <a href="">
+                            <img src="assets/image/enamad.png" alt="">
+                        </a>
+                        <div class="flex gap-3">
+                            <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                               href="">
+                                <i class="text-3xl text-white fab fa-instagram"></i>
+                            </a>
+                            <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                               href="">
+                                <i class="text-3xl text-white fab fab fa-telegram"></i>
+                            </a>
+                            <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                               href="">
+                                <i class="text-3xl text-white fab fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="p-5 flex flex-col items-center justify-center bg-[--main-color] text-[--second-color]">
+            <h6>تمامی حقوق این سایت متعلق به ردگلد است.</h6>
+            <h6>طراحی شده با ❤️ توسط محدثه حدادی</h6>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/index.js"></script>
+    <script src="assets/js/productions.js"></script>
+</body>
+
+</html>

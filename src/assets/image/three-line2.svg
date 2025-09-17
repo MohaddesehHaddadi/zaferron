@@ -1,0 +1,25 @@
+<svg width="1440" height="524" viewBox="0 0 1440 524" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-95.1005" y="-23.1" width="1655.2" height="500.201"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(11.55px);height:100%;width:100%"></div></foreignObject><path data-figma-bg-blur-radius="23.1" d="M-70 9.17144C18.8204 -10.8272 358.519 -4.79524 693.544 241.657C924.171 411.312 1195.3 505.641 1535 419.646" stroke="url(#paint0_linear_1097_3356)" stroke-opacity="0.84" stroke-width="4" stroke-linecap="round"/>
+<foreignObject x="-95.1005" y="11.9" width="1655.2" height="500.201"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(11.55px);height:100%;width:100%"></div></foreignObject><path data-figma-bg-blur-radius="23.1" d="M-70 44.1714C18.8204 24.1728 358.519 30.2048 693.544 276.657C924.171 446.312 1195.3 540.641 1535 454.646" stroke="url(#paint1_linear_1097_3356)" stroke-opacity="0.84" stroke-width="4" stroke-linecap="round"/>
+<foreignObject x="-95.1005" y="46.9" width="1655.2" height="500.201"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(11.55px);height:100%;width:100%"></div></foreignObject><path data-figma-bg-blur-radius="23.1" d="M-70 79.1714C18.8204 59.1728 358.519 65.2048 693.544 311.657C924.171 481.312 1195.3 575.641 1535 489.646" stroke="url(#paint2_linear_1097_3356)" stroke-opacity="0.84" stroke-width="4" stroke-linecap="round"/>
+<defs>
+<linearGradient id="paint0_linear_1097_3356" x1="732.5" y1="2" x2="732.5" y2="452" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EC330B"/>
+<stop offset="0.17" stop-color="#C22A09" stop-opacity="0"/>
+<stop offset="0.95" stop-color="#B12608" stop-opacity="0.08"/>
+<stop offset="1" stop-color="#861D06"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1097_3356" x1="732.5" y1="37" x2="732.5" y2="487" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EC330B"/>
+<stop offset="0.17" stop-color="#C22A09" stop-opacity="0"/>
+<stop offset="0.95" stop-color="#B12608" stop-opacity="0.08"/>
+<stop offset="1" stop-color="#861D06"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1097_3356" x1="732.5" y1="72" x2="732.5" y2="522" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EC330B"/>
+<stop offset="0.17" stop-color="#C22A09" stop-opacity="0"/>
+<stop offset="0.95" stop-color="#B12608" stop-opacity="0.08"/>
+<stop offset="1" stop-color="#861D06"/>
+</linearGradient>
+</defs>
+</svg>

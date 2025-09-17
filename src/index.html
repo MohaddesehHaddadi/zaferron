@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="{زعفران,ردگلد,redgold,فروش زعفران}" name="keywords">
+    <meta name="developer" content="محدثه حدادی">
+    <title>ردگلد</title>
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/solid.css">
+    <link rel="stylesheet" href="assets/css/regular.css">
+    <link rel="stylesheet" href="assets/css/brands.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="assets/css/final.css" rel="stylesheet">
+</head>
+
+<body class="font-Iran-yekan select-none">
+<section>
+    <nav id="mobile-menu-hide"
+         class="transition-all duration-300 absolute -right-full z-50 text-[--second-color] bg-[--main-color] h-screen w-2/3 sm:w-1/2">
+        <div class="flex flex-col mt-10">
+            <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="index.html">
+                    <span
+                            class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">خانه</span>
+            </a>
+            <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="productions.html">
+                    <span
+                            class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">محصولات</span>
+            </a>
+            <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="contact-us.html">
+                    <span class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">درباره
+                        ما</span>
+            </a>
+            <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="contact-us.html">
+                    <span class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">تماس
+                        با ما</span>
+            </a>
+        </div>
+    </nav>
+    <div class="overlay transition-all duration-300 fixed -left-full  w-full h-full bg-[#efe6fdc5] z-40"></div>
+</section> <!--همبرگر منو-->
+<section id="header" class="">
+    <div class="hidden md:block w-[90%] xl:w-[85%] mx-auto py-5"><!--منودسکتاپ-->
+        <header class="w-full flex justify-between items-end z-20 lg:text-sm xl:text-base 2xl:text-lg relative">
+            <div class="flex gap-5 lg:gap-3 items-end">
+                <a class="xl:w-32 lg:w-36 2xl:w-40" href="index.html" id="logo">
+                    <img class="w-full" alt="ردگلد" src="assets/image/redgold%201.svg">
+                </a>
+                <nav>
+                    <div class="flex lg:gap-2 xl:gap-9 xl:text-xl">
+                        <a class="group/item px-3 font-Iran-yekan-bold text-[--main-color] " href="index.html">
+                                <span
+                                        class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1]">خانه</span>
+                        </a>
+                        <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="productions.html">
+                                <span
+                                        class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">محصولات</span>
+                        </a>
+                        <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="contact-us.html">
+                                <span
+                                        class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">درباره
+                                    ما</span>
+                        </a>
+                        <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="contact-us.html">
+                                <span
+                                        class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">تماس
+                                    با ما</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+            <div class="flex gap-5 2xl:gap-8 items-center justify-center">
+                <div class="mySearchIcon cursor-pointer flex bg-[--second-color] p-3 rounded-lg border-2 border-[--second-color] focus:border-[--main-color] hover:bg-white hover:border-[--main-color] transition-all duration-300"
+                     tabindex="0">
+                    <img src="assets/image/icon/search.svg" alt="">
+                    <form action="" class="formInput hidden cursor-pointer ">
+                        <input class="bg-[--second-color] search outline-0 w-0 transition-all duration-300"
+                               id="searchInput" required>
+                    </form>
+                </div>
+                <a href=""
+                   class="bg-[--second-color] border-2 border-[--second-color] p-3 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                    <img src="assets/image/icon/shopping-cart.svg" alt="">
+                </a>
+                <a class="hidden lg:block text-center p-3 bg-[--main-color] text-white border-[--main-color] rounded-lg hover:bg-white hover:text-[--main-color] border-2 transition-all duration-300"
+                   href="support.html">
+                    ورود | ثبت نام</a>
+                <a href="" class="lg:hidden bg-[--second-color] border-2 border-[--second-color] p-3 rounded-lg">
+                    <img src="assets/image/icon/user.svg" alt="">
+                </a>
+            </div>
+        </header>
+    </div>
+
+    <div class=" md:hidden w-[90%] mx-auto py-5"><!--منو موبایل-->
+        <header class="w-full flex justify-between items-center z-20 lg:text-sm xl:text-base 2xl:text-lg relative">
+            <div class=" flex gap-3 items-end justify-between w-full">
+                <div id="humburger-menu" href=""
+                     class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                    <img class="sm:w-[28px]" src="assets/image/icon/menu.svg" alt="">
+                </div>
+                <div href=""
+                     class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                    <img class="sm:w-[28px]" src="assets/image/icon/search.svg" alt="">
+                </div>
+
+                <a class="" href="index.html">
+                    <img class="w-full" alt="ردگلد" src="assets/image/redgold%201.svg">
+                </a>
+                <a href=""
+                   class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                    <img class="sm:w-[28px]" src="assets/image/icon/shopping-cart.svg" alt="">
+                </a>
+                <a href=""
+                   class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                    <img class="sm:w-[28px]" src="assets/image/icon/user.svg" alt="">
+                </a>
+            </div>
+        </header>
+    </div>
+</section>
+<main>
+    <div class="w-[90%] xl:w-[85%] mx-auto py-8 lg:py-12">
+        <div class="w-full flex flex-col-reverse lg:flex-row justify-between gap-16">
+            <div class="lg:w-[65%] flex flex-col gap-10 justify-center">
+                <h1
+                        class="text-center lg:text-right font-doran-bold  text-[32px] sm:text-3xl md:text-4xl xl:text-[42px] px-12 lg:p-0">
+                    فروش انواع <strong class="text-red-600">زعفران</strong> های اصیل و ارگانیک</h1>
+                <p class="text-justify 2xl:text-2xl text-gray-700">زعفرانی که قدرت‌های طبیعت را در خود جای داده است!
+                    ما زعفران اصیل و ارگانیک را برای شما فراهـــم کرده ‌ایم. تنها با یک قاشق کوچـــک از این طلایـــی
+                    ، غذا های خود را تبدیـــل به تجربــه‌ای خارق‌الــعاده کنید. علاوه بر کاربرد آشپزی ، زعفران به
+                    دلیل خواص دارویی فراوانــش نیز شهرت دارد. از آن به عنوان یک آرام‌ بخش طبیعی ، ضد افسردگی و
+                    تقویت‌کننده سیستم ایمنــی بدن استــفاده می‌شود و در طب سنتی برای درمان بسیاری از بیماری‌ها توصیه
+                    می‌شود.</p>
+                <div class="flex justify-center lg:justify-start gap-7">
+                    <a class="w-40 text-center p-3 text-sm sm:text-base bg-[--third-color] text-white border-[--third-color] rounded-lg hover:bg-white hover:text-[--main-color] border-2 transition duration-300"
+                       href="productions.html">
+                        مشاهده محصولات</a>
+                    <a class="group/item relative w-40 text-center p-3 text-sm sm:text-base  text-[--third-color] border-[--third-color] rounded-lg hover:bg-[--third-color] border-2 transition duration-300"
+                       href="contact-us.html">
+                        تماس با ما
+                        <i
+                                class="fa-solid fa-phone absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-white hidden group-hover/item:inline-block text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="lg:w-[35%] px-16 sm:px-24 md:px-36 lg:p-0">
+                <div
+                        class="w-full rounded-t-full pt-2 px-2 bg-gradient-to-b from-[#5f1DBD] from-15% via-[#1c112b4a] to-[#1c112b00]">
+                    <div class="w-full p-4 rounded-t-full bg-white">
+                        <div
+                                class="w-full relative rounded-t-full bg-gradient-to-b from-[#9755F47F] via-[#1c112b28] to-[#1C112B01]">
+                            <img class="static bottom-0 w-full left-0 translate-y-14 scale-105"
+                                 src="assets/image/kashmiri-zaffron.png" alt="">
+                            <img
+                                    class="moving absolute top-8 sm:-top-7 -left-16 w-1/2 md:w-2/5 lg:w-3/5 xl:w-[190px]"
+                                    src="assets/image/011.png" alt="">
+                            <img
+                                    class="moving absolute top-5 sm:top-1 -right-10 w-1/2 md:w-2/5 lg:w-3/5 xl:w-[180px]"
+                                    src="assets/image/12.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<section>
+    <div class="w-[90%] xl:w-[85%] mx-auto py-10">
+        <h3 class="font-doran-bold text-center text-[--main-color] text-3xl md:text-4xl">
+            دسته بندی محصولات
+        </h3>
+        <div class="flex justify-center gap-x-5 sm:gap-x-10  gap-y-8 flex-wrap md:flex-nowrap my-16">
+            <a href="productions.html" class="group text-center">
+                <div
+                        class="relative rounded-full flex items-center justify-center after:absolute after:content-[''] after:w-[102.5%] after:h-[102.5%] after:rounded-full after:bg-gradient-to-b after:from-[#9550f4fd] after:to-[#1C112B01] after:-z-10 after:opacity-0 after:origin-bottom group-hover:after:opacity-100 group-hover:after:shadow-my after:transition-all after:duration-300">
+                    <img src="assets/image/z1.png" alt="">
+                </div>
+                <h2 class="text-[--main-color] text-xl pt-5">دختر پیچ</h2>
+            </a>
+            <a href="productions.html" class="group text-center">
+                <div
+                        class="relative rounded-full flex items-center justify-center after:absolute after:content-[''] after:w-[102.5%] after:h-[102.5%] after:rounded-full after:bg-gradient-to-b after:from-[#9550f4fd] after:to-[#1C112B01] after:-z-10 after:opacity-0 after:origin-bottom group-hover:after:opacity-100 group-hover:after:shadow-my after:transition-all after:duration-300">
+                    <img src="assets/image/z4.png" alt="">
+                </div>
+                <h2 class="text-[--main-color] text-xl pt-5">پوشال</h2>
+            </a>
+            <a href="productions.html" class="group text-center">
+                <div
+                        class="relative rounded-full flex items-center justify-center after:absolute after:content-[''] after:w-[102.5%] after:h-[102.5%] after:rounded-full after:bg-gradient-to-b after:from-[#9550f4fd] after:to-[#1C112B01] after:-z-10 after:opacity-0 after:origin-bottom group-hover:after:opacity-100 group-hover:after:shadow-my after:transition-all after:duration-300">
+                    <img src="assets/image/z5.png" alt="">
+                </div>
+                <h2 class="text-[--main-color] text-xl pt-5">نگین</h2>
+            </a>
+            <a href="productions.html" class="group text-center">
+                <div
+                        class="relative rounded-full flex items-center justify-center after:absolute after:content-[''] after:w-[102.5%] after:h-[102.5%] after:rounded-full after:bg-gradient-to-b after:from-[#9550f4fd] after:to-[#1C112B01] after:-z-10 after:opacity-0 after:origin-bottom group-hover:after:opacity-100 group-hover:after:shadow-my after:transition-all after:duration-300">
+                    <img src="assets/image/z3.png" alt="">
+                </div>
+                <h2 class="text-[--main-color] text-xl pt-5">سفید</h2>
+            </a>
+            <a href="productions.html" class="group text-center">
+                <div
+                        class="relative rounded-full flex items-center justify-center after:absolute after:content-[''] after:w-[102.5%] after:h-[102.5%] after:rounded-full after:bg-gradient-to-b after:from-[#9550f4fd] after:to-[#1C112B01] after:-z-10 after:opacity-0 after:origin-bottom group-hover:after:opacity-100 group-hover:after:shadow-my after:transition-all after:duration-300">
+                    <img src="assets/image/z2.png" alt="">
+                </div>
+                <h2 class="text-[--main-color] text-xl pt-5">سرگل</h2>
+            </a>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="w-[90%] xl:w-[85%] mx-auto py-10">
+        <div class="px-10 md:px-14 pt-8 pb-4 rounded-[50px] bg-gradient-to-b sm:bg-gradient-to-l from-[--main-color] to-[--third-color] flex
+        flex-col sm:flex-row items-center justify-center gap-10 overflow-hidden">
+            <div class="flex flex-col items-center gap-5 relative">
+                <img class="absolute -right-24 -top-20 w-full" src="assets/image/Ellipse 51.svg" alt="">
+                <img class="absolute right-0 -top-2" src="assets/image/Star 2.svg" alt="">
+                <img class="absolute -left-28 -top-9" src="assets/image/Ellipse 51.svg" alt="">
+                <img class="absolute md:-left-7 -left-3 top-20 w-[12px]" src="assets/image/Star 2.svg" alt="">
+                <div class="w-52 text-[--fourth-color] text-center">
+                    <h3 class="font-doran-bold text-[42px] leading-[1.3]">پیشنـــــهاد
+                        شگـــــفتانه</h3>
+                    <h4 class="text-[--fourth-color]">تخفیفات ویژه تا ۵۰%</h4>
+                </div>
+                <div class="w-full flex flex-row-reverse gap-2">
+                    <div
+                            class="w-14 h-14 sm:w-12 sm:h-12 flex flex-col items-center justify-center text-white p-2 bg-[#FFFFFF10] text-center rounded-lg shadow-myInset">
+                        <span class="text-2xl block sm:text-xl">۱۲</span>
+                        <span class="text-xs block">روز</span>
+                    </div>
+                    <div
+                            class="w-14 h-14 sm:w-12 sm:h-12 flex flex-col items-center justify-center text-white p-2 bg-[#FFFFFF10] text-center rounded-lg shadow-myInset">
+                        <span class="text-2xl block sm:text-xl">۶</span>
+                        <span class="text-xs block">ساعت</span>
+                    </div>
+                    <div
+                            class="w-14 h-14 sm:w-12 sm:h-12 flex flex-col items-center justify-center text-white p-2 bg-[#FFFFFF10] text-center rounded-lg shadow-myInset">
+                        <span class="text-2xl block sm:text-xl">۲۰</span>
+                        <span class="text-xs">دقیقه</span>
+                    </div>
+                    <div
+                            class="w-14 h-14 sm:w-12 sm:h-12 flex flex-col items-center justify-center text-white p-2 bg-[#FFFFFF10] text-center rounded-lg shadow-myInset">
+                        <span class="text-2xl block sm:text-xl">۱۱</span>
+                        <span class="text-xs">ثانیه</span>
+                    </div>
+                </div>
+                <a class="w-48 sm:w-40 text-center p-3 bg-[--fourth-color] text-white border-[--fourth-color] rounded-lg hover:bg-[--main-color] border-2 transition duration-300"
+                   href="productions.html">
+                    مشاهده محصولات</a>
+            </div>
+
+            <div class="swiper mySwiper w-full h-full ">
+                <div class="swiper-wrapper pb-6">
+                    <div class="swiper-slide relative group p-2">
+                        <div
+                                class="group-hover:scale-[103%] transition duration-300 rounded-b-[1800px] rounded-t-full bg-gradient-to-br from-[--fourth-color] via-[#e6a5001e] via-70% to-[#ffffff02] p-2">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <div
+                                    class="bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                                <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                                <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                                <div class="w-full flex justify-between">
+                                    <a href=""
+                                       class="group/a relative z-10 hover:bg-[--main-color] shadow hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                        <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                             alt="">
+                                        <img class="opacity-0 group-hover/a:opacity-100
+                                             absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                             src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                    </a>
+                                    <div class="flex flex-col justify-end items-end">
+                                        <del class="text-sm">۵۰۰,۰۰۰ <span>تومان</span></del>
+                                        <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide relative group p-2">
+                        <div
+                                class="group-hover:scale-[103%] transition duration-300 rounded-b-[1800px] rounded-t-full bg-gradient-to-br from-[--fourth-color] via-[#e6a5001e] via-70% to-[#ffffff02] p-2">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <div
+                                    class="bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                                <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                                <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                                <div class="w-full flex justify-between">
+                                    <a href=""
+                                       class="group/a relative z-10 hover:bg-[--main-color] shadow hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                        <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                             alt="">
+                                        <img class="opacity-0 group-hover/a:opacity-100
+                                             absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                             src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                    </a>
+                                    <div class="flex flex-col justify-end items-end">
+                                        <del class="text-sm">۵۰۰,۰۰۰ <span>تومان</span></del>
+                                        <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide relative group p-2">
+                        <div
+                                class="group-hover:scale-[103%] transition duration-300 rounded-b-[1800px] rounded-t-full bg-gradient-to-br from-[--fourth-color] via-[#e6a5001e] via-70% to-[#ffffff02] p-2">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <div
+                                    class="bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                                <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                                <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                                <div class="w-full flex justify-between">
+                                    <a href=""
+                                       class="group/a relative z-10 hover:bg-[--main-color] shadow hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                        <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                             alt="">
+                                        <img class="opacity-0 group-hover/a:opacity-100
+                                             absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                             src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                    </a>
+                                    <div class="flex flex-col justify-end items-end">
+                                        <del class="text-sm">۵۰۰,۰۰۰ <span>تومان</span></del>
+                                        <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide relative group p-2">
+                        <div
+                                class="group-hover:scale-[103%] transition duration-300 rounded-b-[1800px] rounded-t-full bg-gradient-to-br from-[--fourth-color] via-[#e6a5001e] via-70% to-[#ffffff02] p-2">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <div
+                                    class="bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                                <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                                <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                                <div class="w-full flex justify-between">
+                                    <a href=""
+                                       class="group/a relative z-10 hover:bg-[--main-color] shadow hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                        <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                             alt="">
+                                        <img class="opacity-0 group-hover/a:opacity-100
+                                             absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                             src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                    </a>
+                                    <div class="flex flex-col justify-end items-end">
+                                        <del class="text-sm">۵۰۰,۰۰۰ <span>تومان</span></del>
+                                        <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide relative group p-2">
+                        <div
+                                class="group-hover:scale-[103%] transition duration-300 rounded-b-[1800px] rounded-t-full bg-gradient-to-br from-[--fourth-color] via-[#e6a5001e] via-70% to-[#ffffff02] p-2">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <div
+                                    class="bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                                <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                                <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                                <div class="w-full flex justify-between">
+                                    <a href=""
+                                       class="group/a relative z-10 hover:bg-[--main-color] shadow hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                        <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                             alt="">
+                                        <img class="opacity-0 group-hover/a:opacity-100
+                                             absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                             src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                    </a>
+                                    <div class="flex flex-col justify-end items-end">
+                                        <del class="text-sm">۵۰۰,۰۰۰ <span>تومان</span></del>
+                                        <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination w-auto"></div>
+            </div>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="w-[90%] xl:w-[85%] mx-auto py-10">
+        <div class="px-10 md:px-14 pt-8 pb-4 rounded-[50px] bg-[--second-color] flex
+        flex-col sm:flex-row items-center justify-center gap-10 overflow-hidden relative">
+            <img src="assets/image/gol.svg" alt=""
+                 class="absolute right-1/2 translate-x-1/2 sm:right-0 sm:translate-x-0 top-0">
+            <div class="flex flex-col items-center justify-between h-72">
+                <div>
+                    <div class="flex items-center justify-center">
+                        <img src="assets/image/zaffron-gol.svg" alt="">
+                        <h3 class="font-doran-bold text-[42px] text-[--main-color]">محصولات</h3>
+                    </div>
+                    <h4 class="w-52 text-center mt-3">تنوع بسیار بالای محصولات</h4>
+                </div>
+                <a class="w-48 sm:w-40 text-center p-3 bg-[--main-color] text-white border-[--main-color] rounded-lg hover:text-[--main-color] hover:bg-[#ffffff00] border-2 transition duration-300 z-10"
+                   href="support.html">
+                    مشاهده محصولات</a>
+            </div>
+
+            <div class="swiper mySwiper2 w-full h-full ">
+                <div class="swiper-wrapper pb-4">
+                    <div class="swiper-slide p-6 group">
+                        <div
+                                class="group-hover:scale-[103%] group-hover:shadow-item group-hover:shadow-[#5006b73c] transition duration-300 bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+
+                            <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                            <div class="w-full flex justify-between">
+                                <a href=""
+                                   class="group/a relative z-10 hover:bg-[--main-color]  hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                    <img class="w-full" src="assets/image/icon/shopping-cart.svg" alt="">
+                                    <img class="opacity-0 group-hover/a:opacity-100
+                                 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                         src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                </a>
+                                <div class="flex flex-col justify-end items-end">
+                                    <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide p-6 group">
+                        <div
+                                class="group-hover:scale-[103%] group-hover:shadow-item group-hover:shadow-[#5006b73c] transition duration-300 bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                            <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                            <div class="w-full flex justify-between">
+                                <a href=""
+                                   class="group/a relative z-10 hover:bg-[--main-color]  hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                    <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                         alt="">
+                                    <img class="opacity-0 group-hover/a:opacity-100
+                                 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                         src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                </a>
+                                <div class="flex flex-col justify-end items-end">
+                                    <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide p-6 group">
+                        <div
+                                class="group-hover:scale-[103%] group-hover:shadow-item group-hover:shadow-[#5006b73c] transition duration-300 bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                            <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                            <div class="w-full flex justify-between">
+                                <a href=""
+                                   class="group/a relative z-10 hover:bg-[--main-color]  hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                    <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                         alt="">
+                                    <img class="opacity-0 group-hover/a:opacity-100
+                                 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                         src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                </a>
+                                <div class="flex flex-col justify-end items-end">
+                                    <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide p-6 group">
+                        <div
+                                class="group-hover:scale-[103%] group-hover:shadow-item group-hover:shadow-[#5006b73c] transition duration-300 bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                            <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                            <div class="w-full flex justify-between">
+                                <a href=""
+                                   class="group/a relative z-10 hover:bg-[--main-color]  hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                    <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                         alt="">
+                                    <img class="opacity-0 group-hover/a:opacity-100
+                                 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                         src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                </a>
+                                <div class="flex flex-col justify-end items-end">
+                                    <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide p-6 group">
+                        <div
+                                class="group-hover:scale-[103%] group-hover:shadow-item group-hover:shadow-[#5006b73c] transition duration-300 bg-white rounded-t-full rounded-b-[1800px] flex flex-col items-center justify-center p-5 gap-3">
+                            <a href="productions.html" class="w-full h-full absolute left-0 top-0"></a>
+                            <img src="assets/image/saffron.plus.jpg 1.png" alt="">
+                            <h4 class="text-xl lg:text-lg md:text-base 2xl:text-xl">زعفران نگین ۱۰ گرمی</h4>
+                            <div class="w-full flex justify-between">
+                                <a href=""
+                                   class="group/a relative z-10 hover:bg-[--main-color]  hover:shadow-lg hover:shadow-[#4f06b754] transition-all duration-300 p-3 border border-[--main-color] rounded-xl">
+                                    <img class="w-full stroke-red-700" src="assets/image/icon/shopping-cart.svg"
+                                         alt="">
+                                    <img class="opacity-0 group-hover/a:opacity-100
+                                 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 justify-center"
+                                         src="assets/image/icon/shopping-cart copy.svg" alt="">
+                                </a>
+                                <div class="flex flex-col justify-end items-end">
+                                    <span class="text-lg">۲۰۰,۰۰۰<span class="p-1">تومان</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination w-auto"></div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="relative">
+    <img class="absolute top-1/3 md:top-0 w-full" src="assets/image/three-line.svg" alt="">
+    <!-- <img class="block md:hidden absolute top-[25%] -z-30 left-0 w-full" src="assets/image/threeline-mobile.png" alt=""> -->
+    <img class="hidden lg:block -z-20 absolute top-1/2 -translate-y-1/2 w-[16%]" src="assets/image/half-zaffron.png"
+         alt="">
+    <img class="hidden lg:block -z-10 absolute top-1/2 -right-1/3 -translate-x-1/2 -translate-y-1/2 w-[35%]"
+         src="assets/image/Ellipse 51.svg" alt="">
+    <div class="w-[90%] xl:w-[85%] mx-auto py-10">
+        <div class="flex flex-col md:flex-row md:gap-5 gap-12 lg:gap-12 justify-end items-center">
+            <div
+                    class="font-doran-bold text-6xl md:text-4xl lg:text-5xl xl:text-6xl text-[--main-color] md:w-[25%]">
+                <h6>ویدیو تولید<br> مــحصولات</h6>
+            </div>
+            <div class="rounded-[50px] border w-full md:w-3/4 lg:w-2/3 relative">
+                <video id="my-video" class="rounded-[50px] border w-full " width="320" height="240">
+                    <source src="assets/video/zaffron-video.mp4" type="video/mp4">
+                </video>
+                <div class="absolute top-0">
+                    <img id="video-cover" class="rounded-[50px]" src="assets/image/video-cover.png" alt="">
+                    <span id="play-button"
+                          class="absolute right-1/2 translate-x-1/2 bottom-1/2 translate-y-1/2 flex items-center justify-center bg-[#efe6fd62] rounded-full w-24 h-24 hover:scale-105 transition duration-300 after:transition after:duration-500 after:contents-[''] after:w-24 after:h-24 after:bg-[#efe6fd29] after:inline-block after:absolute after:rounded-full hover:after:scale-110">
+                            <span class="inline-block p-4 bg-[--second-color] rounded-full">
+                                <img src="assets/image/icon/play.svg" alt="">
+                            </span>
+                        </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="shadow-my rounded-xl w-[90%] xl:w-[85%] mx-auto my-10 swiper mySwiper3">
+        <div class="flex swiper-wrapper">
+            <div class="swiper-slide flex gap-3 p-5 rounded-xl">
+                <img src="assets/image/wallet.svg" alt="">
+                <div class="text-[#175703] flex flex-col justify-center">
+                    <h6 class="text-lg">پرداخت درب منزل</h6>
+                    <h6 class="text-sm">امکان پرداخت در محل</h6>
+                </div>
+            </div>
+            <div class="swiper-slide flex gap-3 p-5 rounded-xl">
+                <img src="assets/image/medalStar.svg" alt="">
+                <div class="text-[#175703] flex flex-col justify-center">
+                    <h6 class="text-lg"> ضمانت </h6>
+                    <h6 class="text-sm"> کیفیت محصول </h6>
+                </div>
+            </div>
+            <div class="swiper-slide flex gap-3 p-5 rounded-xl">
+                <img src="assets/image/truckTick.svg" alt="">
+                <div class="text-[#175703] flex flex-col justify-center">
+                    <h6 class="text-lg"> ارسال رایگان </h6>
+                    <h6 class="text-sm"> به سراسر تهران </h6>
+                </div>
+            </div>
+            <div class="swiper-slide flex gap-3 p-5 rounded-xl">
+                <img src="assets/image/messageText.svg" alt="">
+                <div class="text-[#175703] flex flex-col justify-center">
+                    <h6 class="text-lg"> پشتیبانی ۲۴ ساعته</h6>
+                    <h6 class="text-sm">از ساعت ۹ صبح تا ۱۰ شب</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="relative">
+    <img class="hidden md:block absolute bottom-0 right-[5%] rotate-12" src="assets/image/zaffron-dane.png" alt="">
+    <img class="hidden md:block absolute left-[5%] top-20 -rotate-12" src="assets/image/zaffron-dane.png" alt="">
+    <img class="hidden md:block w-[15%] lg:w-auto absolute left-[5%] bottom-0" src="assets/image/zaffron-dane2.png"
+         alt="">
+    <img class="hidden md:block w-[15%] lg:w-auto absolute  top-20" src="assets/image/zaffron-dane2.png" alt="">
+
+    <div class="relative w-[90%] xl:w-[80%] mx-auto py-10 swiper mySwiper4">
+        <img class="absolute right-[7%] sm:right-[13%] lg:right-1/4 w-[13%] md:w-auto"
+             src="assets/image/Subtract (1).svg" alt="">
+        <img class="absolute left-[7%] sm:left-[13%] lg:left-1/4 w-[13%] md:w-auto" src="assets/image/Union.svg"
+             alt="">
+        <h3 class="font-doran-bold mb-16 text-center text-[--main-color] text-3xl md:text-4xl">
+            نظرات مشتــریان
+        </h3>
+        <div class="swiper-wrapper py-8 md:py-10 lg:py-16 items-stretch">
+            <div class=" swiper-slide p-5">
+                <div
+                        class="relative group hover:scale-105 transition-all duration-300 rounded-[30px] hover:shadow-lg hover:shadow-gray-400">
+                    <div class="">
+                            <span
+                                    class="group-hover:shadow-lg group-hover:shadow-gray-400 transition-all duration-300  rounded-full absolute w-14 h-14 right-1/2 -top-10 translate-x-1/2 z-30 after:content-[''] after:w-[200%] after:h-[105%] after:rounded-full after:bg-gradient-to-b after:from-[#9550f4fd] after:to-[#1C112B01] after:z-20">
+                                <img class="w-full" src="assets/image/comment3.png" alt="">
+                            </span>
+                        <span
+                                class="absolute right-1/2 -top-[50px] translate-x-1/2 bg-white z-10 inline-block w-[75px] h-20 rounded-full"></span>
+                        <div
+                                class="flex gap-14 absolute overflow-hidden left-0 w-full h-full -z-10 rounded-b-[30px] border-b-[10px] border-[--main-color]">
+                            <div class="absolute right-1/2 translate-x-1/2 w-16 h-full bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                        </div>
+                    </div>
+                    <div class="p-12 flex flex-col items-center">
+                        <h6 class="text-sm text-[--main-color]"> سحر محمدی</h6>
+                        <div>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                        </div>
+                        <p class="text-gray-500 text-center font-Iran-yekan-light text-sm 2xl:text-base ">
+                            کیفیت زعفران واقعا عالی و درجه یک بود
+                            عطر و طعم بسیار خوبی داره
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class=" swiper-slide p-5">
+                <div
+                        class="relative group hover:scale-105 transition-all duration-300 rounded-[30px] hover:shadow-lg hover:shadow-gray-400">
+                    <div class="">
+                            <span
+                                    class="group-hover:shadow-lg group-hover:shadow-gray-400 transition-all duration-300 rounded-full absolute w-14 h-14 right-1/2 -top-10 translate-x-1/2 z-20">
+                                <img class="w-full" src="assets/image/comment1.svg" alt="">
+                            </span>
+                        <span
+                                class="absolute right-1/2 -top-[50px] translate-x-1/2 bg-white z-10 inline-block w-[75px] h-20 rounded-full"></span>
+                        <div
+                                class="flex gap-14 absolute overflow-hidden left-0 w-full h-full -z-10 rounded-b-[30px] border-b-[10px] border-[--main-color]">
+                            <div class="absolute right-1/2 translate-x-1/2 w-16 h-full bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                        </div>
+                    </div>
+                    <div class="p-12 flex flex-col items-center">
+                        <h6 class="text-sm text-[--main-color]"> علی رضایی </h6>
+                        <div>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                        </div>
+                        <p class="text-gray-500 text-center font-Iran-yekan-light text-sm 2xl:text-base ">
+                            از کیفیت زعفران خیلی خیلی راضیم عطر و طعم واقعی رو میشه حس کرد
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class=" swiper-slide p-5">
+                <div
+                        class="relative group hover:scale-105 transition-all duration-300 rounded-[30px] hover:shadow-lg hover:shadow-gray-400">
+                    <div class="">
+                            <span
+                                    class="group-hover:shadow-lg group-hover:shadow-gray-400 transition-all duration-300 rounded-full absolute w-14 h-14 right-1/2 -top-10 translate-x-1/2 z-20">
+                                <img class="w-full" src="assets/image/comment2.png" alt="">
+                            </span>
+                        <span
+                                class="absolute right-1/2 -top-[50px] translate-x-1/2 bg-white z-10 inline-block w-[75px] h-20 rounded-full"></span>
+                        <div
+                                class="flex gap-14 absolute overflow-hidden left-0 w-full h-full -z-10 rounded-b-[30px] border-b-[10px] border-[--main-color]">
+                            <div class="absolute right-1/2 translate-x-1/2 w-16 h-full bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                        </div>
+                    </div>
+                    <div class="p-12 flex flex-col items-center">
+                        <h6 class="text-sm text-[--main-color]"> مائده حدادی </h6>
+                        <div>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                        </div>
+                        <p class="text-gray-500 text-center font-Iran-yekan-light text-sm 2xl:text-base ">
+                            ممنونم بابت زعفران های با کیفیتتون واقعا راضیم خدا قوت
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class=" swiper-slide p-5">
+                <div
+                        class="relative group hover:scale-105 transition-all duration-300 rounded-[30px] hover:shadow-lg hover:shadow-gray-400">
+                    <div class="">
+                            <span
+                                    class="group-hover:shadow-lg group-hover:shadow-gray-400 transition-all duration-300 rounded-full absolute w-14 h-14 right-1/2 -top-10 translate-x-1/2 z-20">
+                                <img class="w-full" src="assets/image/comment1.svg" alt="">
+                            </span>
+                        <span
+                                class="absolute right-1/2 -top-[50px] translate-x-1/2 bg-white z-10 inline-block w-[75px] h-20 rounded-full"></span>
+                        <div
+                                class="flex gap-14 absolute overflow-hidden left-0 w-full h-full -z-10 rounded-b-[30px] border-b-[10px] border-[--main-color]">
+                            <div class="absolute right-1/2 translate-x-1/2 w-16 h-full bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                        </div>
+                    </div>
+                    <div class="p-12 flex flex-col items-center">
+                        <h6 class="text-sm text-[--main-color]">علی اکبری</h6>
+                        <div>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                        </div>
+                        <p class="text-gray-500 text-center font-Iran-yekan-light text-sm 2xl:text-base ">
+                            زعفران شما واقعاً بی‌نظیر است! عطر و طعم خاصی به پلوی من اضافه کرد و همه مهمان‌ها از آن
+                            تعریف کردند. حتماً دوباره خرید می‌کنم!
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class=" swiper-slide p-5">
+                <div
+                        class="relative group hover:scale-105 transition-all duration-300 rounded-[30px] hover:shadow-lg hover:shadow-gray-400">
+                    <div class="">
+                            <span
+                                    class="group-hover:shadow-lg group-hover:shadow-gray-400 transition-all duration-300 rounded-full absolute w-14 h-14 right-1/2 -top-10 translate-x-1/2 z-20">
+                                <img class="w-full" src="assets/image/comment3.png" alt="">
+                            </span>
+                        <span
+                                class="absolute right-1/2 -top-[50px] translate-x-1/2 bg-white z-10 inline-block w-[75px] h-20 rounded-full"></span>
+                        <div
+                                class="flex gap-14 absolute overflow-hidden left-0 w-full h-full -z-10 rounded-b-[30px] border-b-[10px] border-[--main-color]">
+                            <div class="absolute right-1/2 translate-x-1/2 w-16 h-full bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                            <div class="w-1/2 rounded-t-[30px] bg-gray-100"></div>
+                        </div>
+                    </div>
+                    <div class="p-12 flex flex-col items-center">
+                        <h6 class="text-sm text-[--main-color]"> نسرین رضایی</h6>
+                        <div>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                            <i class="fas fa-star text-sm text-[--fourth-color]"></i>
+                        </div>
+                        <p class="text-gray-500 text-center font-Iran-yekan-light text-sm 2xl:text-base ">
+                            من همیشه از زعفران برای تهیه دسرهایم استفاده می‌کنم و زعفران شما بهترین کیفیت را دارد.
+                            طعم و رنگش فوق‌العاده است!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-pagination w-auto"></div>
+    </div>
+</section>
+<section>
+    <div class="relative">
+        <div class="mt-24">
+            <a class="z-20 absolute right-1/2 -top-10 translate-x-1/2 bg-[--main-color] w-16 h-16 flex items-center justify-center rounded-full hover:scale-105 hover:shadow-[#2a006460] hover:shadow-item transition-all duration-300"
+               href="#">
+                <img src="assets/image/icon/arrow-up.svg" alt="">
+            </a>
+            <span
+                    class="absolute right-1/2 -top-[62px] translate-x-1/2 bg-white z-10 inline-block w-20 h-24 rounded-full"></span>
+            <div class="flex gap-10 absolute left-0 w-full h-full -z-10">
+                <div class="absolute right-1/2 translate-x-1/2 w-16 h-full bg-[--second-color]"></div>
+                <div class="w-1/2 rounded-t-[50px] bg-[--second-color]"></div>
+                <div class="w-1/2 rounded-t-[50px] bg-[--second-color]"></div>
+            </div>
+        </div>
+        <div class="w-[90%] xl:w-[85%] mx-auto pb-8 pt-20 text-[--main-color] z-10">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-start gap-10">
+                <div class="flex flex-col gap-5 items-center lg:items-start">
+                    <img class="w-1/2" src="assets/image/redgold 1.svg" alt="">
+                    <p class="leading-6 text-sm text-justify">رد گــلد تأمین ، تولید و عرضه محصولات غذایـــی ایــمن
+                        و با کیفیت
+                        با هدف سلامت مـصرف ‌کنندگــان و ارتقــای رقابــت‌ پذیـــری در سطح جـــهانی ، ضمن رعایـــت
+                        اصـــول اخلاق حرفــه‌ای و ارزش‌ آفریــنی برای مشتــریان و سایر ذی ‌نفعان خود می‌داند.</p>
+                </div>
+                <div class="flex flex-wrap h-full">
+                    <div class="basis-1/2 sm:basis-full flex gap-3 items-center lg:items-start">
+                        <img src="assets/image/icon/call.svg" alt="">
+                        <div class=" ">
+                            <h6>شماره تماس</h6>
+                            <h6 class="text-sm">۰۹۹۴۴۵۹۳۵۰۱</h6>
+                        </div>
+                    </div>
+                    <div class="basis-1/2 sm:basis-full flex gap-3 items-center lg:items-start">
+                        <img src="assets/image/icon/sms.svg" alt="">
+                        <div class="">
+                            <h6>ایــمیل</h6>
+                            <h6 class="text-sm">Redgold@gmail.com</h6>
+                        </div>
+                    </div>
+                    <div class="basis-full flex gap-3 items-center lg:items-start justify-center sm:justify-start">
+                        <img src="assets/image/icon/location.svg" alt="">
+                        <div class="">
+                            <h6>آدرس</h6>
+                            <h6 class="text-sm">تهران ، سعادت آباد ، خیابان ششم</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-evenly lg:justify-between">
+                    <div class="flex flex-col items-center gap-5">
+                        <h6 class="font-Iran-yekan-bold">لینک های مهم</h6>
+                        <ul class="flex flex-col gap-5 items-center">
+                            <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                <a class="w-full inline-block" href="index.html">خانه</a>
+                            </li>
+                            <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                <a class="w-full inline-block" href="productions.html">محصولات</a>
+                            </li>
+                            <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                <a class="w-full" href="contact-us.html">تماس با ما</a>
+                            </li>
+                            <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                <a class="w-full" href="contact-us.html">درباره ما</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="flex flex-col items-center gap-5">
+                        <h6 class="font-Iran-yekan-bold">دسترسی سریع</h6>
+                        <ul class="flex flex-col gap-5 items-center">
+                            <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                <a class="w-full inline-block" href="index.html">خانه</a>
+                            </li>
+                            <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                <a class="w-full inline-block" href="productions.html">محصولات</a>
+                            </li>
+                            <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                <a class="w-full inline-block" href="contact-us.html">تماس با ما</a>
+                            </li>
+                            <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                <a class="w-full inline-block" href="contact-us.html">درباره ما</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-5 justify-center items-center basis-full">
+                    <a href="">
+                        <img src="assets/image/enamad.png" alt="">
+                    </a>
+                    <div class="flex gap-3">
+                        <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                           href="">
+                            <i class="text-3xl text-white fab fa-instagram"></i>
+                        </a>
+                        <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                           href="">
+                            <i class="text-3xl text-white fab fab fa-telegram"></i>
+                        </a>
+                        <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                           href="">
+                            <i class="text-3xl text-white fab fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="p-5 flex flex-col items-center justify-center bg-[--main-color] text-[--second-color]">
+        <h6>تمامی حقوق این سایت متعلق به ردگلد است.</h6>
+        <h6>طراحی شده با ❤️ توسط محدثه حدادی</h6>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="assets/js/index.js"></script>
+
+</body>
+
+</html>

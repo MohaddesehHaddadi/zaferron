@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مــحصولات</title>
+    <meta content="{زعفران,ردگلد,redgold,فروش زعفران}" name="keywords">
+    <meta name="developer" content="محدثه حدادی">
+    <title>ردگلد</title>
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/solid.css">
+    <link rel="stylesheet" href="assets/css/regular.css">
+    <link rel="stylesheet" href="assets/css/brands.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="
+https://cdn.jsdelivr.net/npm/nouislider@15.8.1/dist/nouislider.min.css
+" rel="stylesheet">
+
+    <link href="assets/css/final.css" rel="stylesheet">
+</head>
+
+<body class="font-Iran-yekan select-none">
+    <section>
+        <nav id="mobile-menu-hide"
+            class="transition-all duration-300 absolute -right-full z-50 text-[--second-color] bg-[--main-color] h-screen w-2/3 sm:w-1/2">
+            <div class="flex flex-col mt-10">
+                <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="index.html">
+                    <span
+                        class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">خانه</span>
+                </a>
+                <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="productions.html">
+                    <span
+                        class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">محصولات</span>
+                </a>
+                <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="contact-us.html">
+                    <span class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">درباره
+                        ما</span>
+                </a>
+                <a class="group/item font-Iran-yekan-bold border-b border-[#efe6fd77]" href="contact-us.html">
+                    <span class="inline-block w-full p-5 transition duration-300 hover:scale-110 origin-right">تماس
+                        با ما</span>
+                </a>
+            </div>
+        </nav>
+        <div class="overlay transition-all duration-300 fixed -left-full  w-full h-full bg-[#efe6fdc5] z-40"></div>
+    </section> <!--همبرگر منو-->
+    <section id="header" class="">
+        <div class="hidden md:block w-[90%] xl:w-[85%] mx-auto py-5"><!--منودسکتاپ-->
+            <header class="w-full flex justify-between items-end z-20 lg:text-sm xl:text-base 2xl:text-lg relative">
+                <div class="flex gap-5 lg:gap-3 items-end">
+                    <a class="xl:w-32 lg:w-36 2xl:w-40" href="index.html" id="logo">
+                        <img class="w-full" alt="ردگلد" src="assets/image/redgold%201.svg">
+                    </a>
+                    <nav>
+                        <div class="flex lg:gap-2 xl:gap-9 xl:text-xl">
+                            <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="index.html">
+                                <span
+                                    class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1]">خانه</span>
+                            </a>
+                            <a class="group/item px-3 font-Iran-yekan-bold text-[--main-color]" href="productions.html">
+                                <span
+                                    class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">محصولات</span>
+                            </a>
+                            <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="contact-us.html">
+                                <span
+                                    class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">درباره
+                                    ما</span>
+                            </a>
+                            <a class="group/item px-3 font-Iran-yekan-bold text-gray-700" href="contact-us.html">
+                                <span
+                                    class="inline-block relative pb-3 after:content-[''] after:block after:w-full after:scale-x-[0] after:h-1 after:rounded after:bg-[--main-color] after:absolute after:bottom-0 after:origin-center after:transition-all group-hover/item:after:scale-x-[1] group-hover/item:text-[--main-color]">تماس
+                                    با ما</span>
+                            </a>
+                        </div>
+                    </nav>
+                </div>
+                <div class="flex gap-5 2xl:gap-8 items-center justify-center">
+                    <div class="mySearchIcon cursor-pointer flex bg-[--second-color] p-3 rounded-lg border-2 border-[--second-color] focus:border-[--main-color] hover:bg-white hover:border-[--main-color] transition-all duration-300"
+                        tabindex="0">
+                        <img src="assets/image/icon/search.svg" alt="">
+
+                        <form action="" class="formInput hidden cursor-pointer transition-all duration-300">
+                            <input class="w-0 bg-[--second-color] search outline-0 transition-all duration-300"
+                                id="searchInput" required>
+                        </form>
+                    </div>
+                    <a href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 rounded-lg hover:border-[--main-color] hover:bg-white transition">
+                        <img src="assets/image/icon/shopping-cart.svg" alt="">
+                    </a>
+                    <a class="hidden lg:block text-center p-3 bg-[--main-color] text-white border-[--main-color] rounded-lg hover:bg-white hover:text-[--main-color] border-2 transition"
+                        href="">
+                        ورود | ثبت نام</a>
+                    <a href="" class="lg:hidden bg-[--second-color] border-2 border-[--second-color] p-3 rounded-lg">
+                        <img src="assets/image/icon/user.svg" alt="">
+                    </a>
+                </div>
+            </header>
+        </div>
+
+        <div class=" md:hidden w-[90%] mx-auto py-5"><!--منو موبایل-->
+            <header class="w-full flex justify-between items-center z-20 lg:text-sm xl:text-base 2xl:text-lg relative">
+                <div class=" flex gap-3 items-end justify-between w-full">
+                    <div id="humburger-menu" href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                        <img class="sm:w-[28px]" src="assets/image/icon/menu.svg" alt="">
+                    </div>
+                    <div href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                        <img class="sm:w-[28px]" src="assets/image/icon/search.svg" alt="">
+                    </div>
+
+                    <a class="" href="index.html" >
+                        <img class="w-full" alt="ردگلد" src="assets/image/redgold%201.svg">
+                    </a>
+                    <a href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                        <img class="sm:w-[28px]" src="assets/image/icon/shopping-cart.svg" alt="">
+                    </a>
+                    <a href=""
+                        class="bg-[--second-color] border-2 border-[--second-color] p-3 sm:p-4 rounded-lg hover:border-[--main-color] hover:bg-white transition-all duration-300">
+                        <img class="sm:w-[28px]" src="assets/image/icon/user.svg" alt="">
+                    </a>
+                </div>
+            </header>
+        </div>
+    </section>
+    <section>
+        <div class="w-[90%] xl:w-[85%] mx-auto py-10 text-lg">
+            <div class="pb-10 text-gray-700">
+                <a href="index.html">خانه</a>
+                <span>/</span>
+                <a class="text-[--main-color]" href="productions.html">محصولات</a>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-7">
+                <ul class="hidden relative flex justify-center gap-5 items-center text-sm">
+                    <li
+                        class="relative flex item-center justify-center gap-1 bg-[--second-color] text-[--main-color] font-Iran-yekan-bold rounded-[15px] p-5 w-40">
+                        <img class="w-5" src="assets/image/icon/filter-add.svg" alt="">
+                        <span>فیلتر ها</span>
+                        
+                    </li>
+                    
+                    <li class="flex item-center justify-center  bg-[--second-color] text-[--main-color] font-Iran-yekan-bold rounded-[15px] p-5 w-40">
+                        <div class="flex flex-col justify-center gap-1">
+                            <span class="bg-gray-700 h-[2px] w-5 rounded-full"></span>
+                            <span class="bg-gray-700 h-[2px] w-4 rounded-full"></span>
+                            <span class="bg-gray-700 h-[2px] w-3 rounded-full"></span>
+                        </div>
+                        <span>مرتب سازی</span>
+                       </li>
+                </ul>
+                <div class="hidden lg:flex flex-col gap-5 rounded-[50px] p-7 shadow-item shadow-gray-100 lg:w-[45%] xl:w-1/4">
+                    <div
+                        class="flex item-center justify-center p-10 bg-[--second-color] text-[--main-color] font-Iran-yekan-bold text-xl rounded-[35px]">
+                        <img src="assets/image/icon/filter-add.svg" alt="">
+                        <span>فیلتر ها</span>
+                    </div>
+                    <div class=" flex items-center justify-between border-b pb-5 text-gray-500">
+                        <span>کالاهای موجود</span>
+                        <label class="relative inline-block w-14 h-8">
+                            <input type="checkbox" class="peer opacity-0 w-0 h-0 absolute">
+                            <span
+                                class="slider peer-checked:bg-[--main-color] peer-checked:before:bg-[--second-color] peer-checked:before:translate-x-[21px] border border-gray-400 block absolute cursor-pointer top-0 left-0 right-0 bottom-0 rounded-full bg-[--second-color] transition duration-200 before:absolute before:content-[''] before:w-[26px] before:h-[26px] before:rounded-[20px] before:left-1 before:bottom-1/2 before:translate-y-1/2 before:bg-gray-400 before:transition-all before:duration-300"></span>
+                        </label>
+                    </div>
+                    <div class=" flex items-center justify-between border-b pb-5 text-gray-500">
+                        <span>کالاهای تخفیف خورده</span>
+                        <label class="relative inline-block w-14 h-8">
+                            <input type="checkbox" class="peer opacity-0 w-0 h-0 absolute">
+                            <span
+                                class="slider peer-checked:bg-[--main-color] peer-checked:before:bg-[--second-color] peer-checked:before:translate-x-[21px] border border-gray-400 block absolute cursor-pointer top-0 left-0 right-0 bottom-0 rounded-full bg-[--second-color] transition duration-200 before:absolute before:content-[''] before:w-[26px] before:h-[26px] before:rounded-[20px] before:left-1 before:bottom-1/2 before:translate-y-1/2 before:bg-gray-400 before:transition-all before:duration-300"></span>
+                        </label>
+                    </div>
+                    <div id="accordion" class="flex flex-col gap-5 pb-5 text-gray-500">
+                        <div class="flex flex-col gap-5 pb-5 text-gray-500 border-b">
+                            <h6 class="acc-title flex justify-between">
+                                نوع زعفران
+                                <img src="assets/image/icon/arrow-down.svg" alt="">
+                            </h6>
+                            <div class="checkbox-container flex flex-col gap-5">
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    دختر پیچ
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    پوشال
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    نگین
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    سفید
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    سرگل
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-5 pb-5 text-gray-500 border-b">
+                            <h6 class="acc-title flex justify-between">
+                                وزن
+                                <img src="assets/image/icon/arrow-down.svg" alt="">
+                            </h6>
+                            <div class="checkbox-container flex flex-col gap-5">
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    ۰.۵ گرم
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    ۱ گرم
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    ۵ گرم
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                                <label
+                                    class="ios-checkbox relative cursor-pointer select-none text-sm flex flex-row-reverse justify-end gap-3 items-center">
+                                    ۱۰ گرم
+                                    <input type="checkbox" class=" hidden" />
+                                    <div class="checkbox-wrapper relative w-6 h-6 rounded-md transition-all duration-300">
+                                        <div
+                                            class="checkbox-bg  absolute inset-0 rounded-lg border-2 border-[--main-color] transition-all duration-300">
+                                        </div>
+                                        <svg fill="none" viewBox="0 0 24 24"
+                                            class="checkbox-icon absolute inset-0 m-auto w-1/2 h-1/2 text-white scale-0 transition-all duration-300">
+                                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="3"
+                                                stroke="currentColor" d="M4 12L10 18L20 6"
+                                                class="check-path transition-all duration-300"></path>
+                                        </svg>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-5 pb-5 text-gray-500">
+                            <h6 class="acc-title flex justify-between">
+                                قیمت
+                                <img src="assets/image/icon/arrow-down.svg" alt="">
+                            </h6>
+                            <div class="range-slider flex flex-col flex-wrap items-center gap-5">
+                                <div class="flex justify-between items-center w-full border border-gray-500 p-3 rounded-lg">
+                                    <span>از</span>
+                                    <input type="number" value="100000" class="min-price outline-none text-center border-none w-full" min="100000"
+                                       max="1000000">
+                                     <span>تومان</span>
+                                </div>
+                                <div class="flex justify-between items-center w-full border border-gray-500 p-3 rounded-lg">
+                                    <span>از</span>
+                                    <input type="number" value="1000000" class="max-price outline-none text-center border-none w-full" min="100000"
+                                       max="1000000">
+                                       <span>تومان</span>
+                                </div>
+                                
+                                <div class="range grid relative w-full z-10">
+                                    <input type="range" value="100000" class="min-input outline-none"
+                                           min="100000" max="1000000" step="100000">
+                                    <input type="range" value="1000000" class="max-input outline-none"
+                                           min="100000" max="1000000" step="100000">
+                            
+                            
+                                    <div class="slider absolute h-2 w-full bg-gray-300 rounded-full top-1/2 -translate-y-1/2 overflow-hidden -z-10">
+                                        <div class="progress absolute h-full bg-[--main-color]"></div>
+                                    </div>
+                                </div>
+                                <div class="flex justify-between text-sm w-full">
+                                    <span>ارزان ترین</span>
+                                    <span>گران ترین</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col text-sm gap-10 w-full xl:w-3/4">
+                    <div class="hidden md:flex gap-5  lg:gap-2 xl:gap-7 text-gray-700">
+                       <div class="flex gap-3">
+                        <div class="flex flex-col justify-center gap-1">
+                            <span class="bg-gray-700 h-[2px] w-5 rounded-full"></span>
+                            <span class="bg-gray-700 h-[2px] w-4 rounded-full"></span>
+                            <span class="bg-gray-700 h-[2px] w-3 rounded-full"></span>
+                        </div>
+                        <span>مرتب سازی :</span>
+                       </div>
+                        <span class="cursor-pointer hover:text-[--main-color] transition-all duration-300 focus:text-[--main-color]" tabindex="0">پر بازدید ترین</span>
+                        <span class="cursor-pointer hover:text-[--main-color] transition-all duration-300 focus:text-[--main-color]" tabindex="0">جدید ترین</span>
+                        <span class="cursor-pointer hover:text-[--main-color] transition-all duration-300 focus:text-[--main-color]" tabindex="0">پر فروش ترین</span>
+                        <span class="cursor-pointer hover:text-[--main-color] transition-all duration-300 focus:text-[--main-color]" tabindex="0">ارزان ترین</span>
+                        <span class="cursor-pointer hover:text-[--main-color] transition-all duration-300 focus:text-[--main-color]" tabindex="0">گران ترین</span>
+                        <span class="cursor-pointer hover:text-[--main-color] transition-all duration-300 focus:text-[--main-color]" tabindex="0">بالا ترین امتیاز</span>
+                    </div>
+                    <div class="products-wrapper grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 grid-rows-3 items-center justify-center w-full">
+                        
+                    </div>
+                    <div class="pagination flex items-center justify-center gap-5">
+                        <span tabindex="0" class="focus:bg-[--main-color] focus:text-[--second-color] peer peer/item peer-focus:bg-[--second-color] peer-focus:text-[--main-color] bg-[--main-color] text-[--second-color] sm:w-14 w-12 sm:h-14 h-12 flex items-center justify-center rounded-lg cursor-pointer">۱</span>
+                        <span tabindex="0" class="focus:bg-[--main-color] focus:text-[--second-color] peer peer/item peer-focus:bg-[--second-color] peer-focus:text-[--main-color] bg-[--second-color] text-[--main-color] sm:w-14 w-12 sm:h-14 h-12 flex items-center justify-center rounded-lg cursor-pointer">۲</span>
+                        <span tabindex="0" class="focus:bg-[--main-color] focus:text-[--second-color] peer peer/item peer-focus:bg-[--second-color] peer-focus:text-[--main-color] bg-[--second-color] text-[--main-color] sm:w-14 w-12 sm:h-14 h-12 flex items-center justify-center rounded-lg cursor-pointer">۳</span>
+                        <span tabindex="0" class="focus:bg-[--main-color] focus:text-[--second-color] peer peer/item peer-focus:bg-[--second-color] peer-focus:text-[--main-color] bg-[--second-color] text-[--main-color] sm:w-14 w-12 sm:h-14 h-12 flex items-center justify-center rounded-lg cursor-pointer">...</span>
+                        <span tabindex="0" class="focus:bg-[--main-color] focus:text-[--second-color] peer peer/item peer-focus:bg-[--second-color] peer-focus:text-[--main-color] bg-[--second-color] text-[--main-color] sm:w-14 w-12 sm:h-14 h-12 flex items-center justify-center rounded-lg cursor-pointer">6</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <div class="shadow-my rounded-xl w-[90%] xl:w-[85%] mx-auto my-10 swiper mySwiper3">
+            <div class="flex swiper-wrapper">
+                <div class="swiper-slide flex gap-3 p-5 rounded-xl">
+                    <img src="assets/image/wallet.svg" alt="">
+                    <div class="text-[#175703] flex flex-col justify-center">
+                        <h6 class="text-lg">پرداخت درب منزل</h6>
+                        <h6 class="text-sm">امکان پرداخت در محل</h6>
+                    </div>
+                </div>
+                <div class="swiper-slide flex gap-3 p-5 rounded-xl">
+                    <img src="assets/image/medalStar.svg" alt="">
+                    <div class="text-[#175703] flex flex-col justify-center">
+                        <h6 class="text-lg"> ضمانت </h6>
+                        <h6 class="text-sm"> کیفیت محصول </h6>
+                    </div>
+                </div>
+                <div class="swiper-slide flex gap-3 p-5 rounded-xl">
+                    <img src="assets/image/truckTick.svg" alt="">
+                    <div class="text-[#175703] flex flex-col justify-center">
+                        <h6 class="text-lg"> ارسال رایگان </h6>
+                        <h6 class="text-sm"> به سراسر تهران </h6>
+                    </div>
+                </div>
+                <div class="swiper-slide flex gap-3 p-5 rounded-xl">
+                    <img src="assets/image/messageText.svg" alt="">
+                    <div class="text-[#175703] flex flex-col justify-center">
+                        <h6 class="text-lg"> پشتیبانی ۲۴ ساعته</h6>
+                        <h6 class="text-sm">از ساعت ۹ صبح تا ۱۰ شب</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="relative">
+            <div class="mt-24">
+                <a class="z-20 absolute right-1/2 -top-10 translate-x-1/2 bg-[--main-color] w-16 h-16 flex items-center justify-center rounded-full hover:scale-105 hover:shadow-[#2a006460] hover:shadow-item transition-all duration-300"
+                   href="#">
+                    <img src="assets/image/icon/arrow-up.svg" alt="">
+                </a>
+                <span
+                        class="absolute right-1/2 -top-[62px] translate-x-1/2 bg-white z-10 inline-block w-20 h-24 rounded-full"></span>
+                <div class="flex gap-10 absolute left-0 w-full h-full -z-10">
+                    <div class="absolute right-1/2 translate-x-1/2 w-16 h-full bg-[--second-color]"></div>
+                    <div class="w-1/2 rounded-t-[50px] bg-[--second-color]"></div>
+                    <div class="w-1/2 rounded-t-[50px] bg-[--second-color]"></div>
+                </div>
+            </div>
+            <div class="w-[90%] xl:w-[85%] mx-auto pb-8 pt-20 text-[--main-color] z-10">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-start gap-10">
+                    <div class="flex flex-col gap-5 items-center lg:items-start">
+                        <img class="w-1/2" src="assets/image/redgold 1.svg" alt="">
+                        <p class="leading-6 text-sm text-justify">رد گــلد تأمین ، تولید و عرضه محصولات غذایـــی ایــمن
+                            و با کیفیت
+                            با هدف سلامت مـصرف ‌کنندگــان و ارتقــای رقابــت‌ پذیـــری در سطح جـــهانی ، ضمن رعایـــت
+                            اصـــول اخلاق حرفــه‌ای و ارزش‌ آفریــنی برای مشتــریان و سایر ذی ‌نفعان خود می‌داند.</p>
+                    </div>
+                    <div class="flex flex-wrap h-full">
+                        <div class="basis-1/2 sm:basis-full flex gap-3 items-center lg:items-start">
+                            <img src="assets/image/icon/call.svg" alt="">
+                            <div class=" ">
+                                <h6>شماره تماس</h6>
+                                <h6 class="text-sm">۰۹۹۴۴۵۹۳۵۰۱</h6>
+                            </div>
+                        </div>
+                        <div class="basis-1/2 sm:basis-full flex gap-3 items-center lg:items-start">
+                            <img src="assets/image/icon/sms.svg" alt="">
+                            <div class="">
+                                <h6>ایــمیل</h6>
+                                <h6 class="text-sm">Redgold@gmail.com</h6>
+                            </div>
+                        </div>
+                        <div class="basis-full flex gap-3 items-center lg:items-start justify-center sm:justify-start">
+                            <img src="assets/image/icon/location.svg" alt="">
+                            <div class="">
+                                <h6>آدرس</h6>
+                                <h6 class="text-sm">تهران ، سعادت آباد ، خیابان ششم</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-evenly lg:justify-between">
+                        <div class="flex flex-col items-center gap-5">
+                            <h6 class="font-Iran-yekan-bold">لینک های مهم</h6>
+                            <ul class="flex flex-col gap-5 items-center">
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="index.html">خانه</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="productions.html">محصولات</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full" href="contact-us.html">تماس با ما</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full" href="contact-us.html">درباره ما</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="flex flex-col items-center gap-5">
+                            <h6 class="font-Iran-yekan-bold">دسترسی سریع</h6>
+                            <ul class="flex flex-col gap-5 items-center">
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="index.html">خانه</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="productions.html">محصولات</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="contact-us.html">تماس با ما</a>
+                                </li>
+                                <li class="w-full text-center hover:scale-105 transition-all duration-300">
+                                    <a class="w-full inline-block" href="contact-us.html">درباره ما</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-5 justify-center items-center basis-full">
+                        <a href="">
+                            <img src="assets/image/enamad.png" alt="">
+                        </a>
+                        <div class="flex gap-3">
+                            <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                               href="">
+                                <i class="text-3xl text-white fab fa-instagram"></i>
+                            </a>
+                            <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                               href="">
+                                <i class="text-3xl text-white fab fab fa-telegram"></i>
+                            </a>
+                            <a class="hover:scale-105 transition duration-300 bg-[--main-color] rounded-full w-14 h-14 flex items-center justify-center"
+                               href="">
+                                <i class="text-3xl text-white fab fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="p-5 flex flex-col items-center justify-center bg-[--main-color] text-[--second-color]">
+            <h6>تمامی حقوق این سایت متعلق به ردگلد است.</h6>
+            <h6>طراحی شده با ❤️ توسط محدثه حدادی</h6>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/index.js"></script>
+    <script src="assets/js/productions.js"></script>
+</body>
+
+</html>

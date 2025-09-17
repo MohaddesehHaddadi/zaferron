@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "watch": "npx tailwindcss -i ./src/assets/css/style.css -o ./src/assets/css/final.css --watch",
+    "dev": "npx tailwindcss -i ./src/assets/css/style.css -o ./src/assets/css/style.min.css --watch",
+    "build": "npx tailwindcss -i ./src/assets/css/style.css -o ./src/assets/css/style.min.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "bxslider": "^4.2.17",
+    "nouislider": "^15.8.1",
+    "swiper": "^11.2.2"
+  }
+}

@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    @font-face {
+      font-family: 'doran-bold';
+      font-style: normal;
+      font-weight: bold;
+      src:url("../font/doran/doranfanum-bold.ttf") format('truetype'), url('../font/doran/doranfanum-bold.woff') format('woff'),
+      url('../font/doran/doranfanum-bold.woff2') format('woff2');
+    }
+    @font-face {
+        font-family: 'iran-yekan';
+        font-weight: normal;
+        src: url("../font/iranyekan/ttf/iranyekanwebregular.ttf") format('truetype') ,
+        url("../font/iranyekan/woff/iranyekanwebregular.woff") format('woff');
+    }
+    @font-face {
+        font-family: 'iran-yekan-bold';
+        font-weight: bold;
+        src: url("../font/iranyekan/ttf/iranyekanwebbold.ttf") format('truetype') ,
+        url("../font/iranyekan/woff/iranyekanwebbold.woff") format('woff');
+    }
+    @font-face {
+      font-family: 'iran-yekan-light';
+      font-weight: bold;
+      src: url("../font/iranyekan/ttf/iranyekanweblight.ttf") format('truetype') ,
+      url("../font/iranyekan/woff/iranyekanweblight.woff") format('woff');
+  }
+}
+@keyframes moving {
+  from {
+      transform: translateY(0);
+  }
+  to{
+      transform: translateY(-20px);
+  }
+}
+:root{
+    --main-color: #290064;
+    --second-color:#EFE6FD;
+    --third-color:#4F06B7;
+    --fourth-color:#E6A400;
+}
+*{
+    box-sizing: border-box
+}
+html{
+    scroll-behavior: smooth
+}
+.moving{
+  animation-name: moving;
+  animation-duration:2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: ease-in-out;
+}
+.swiper-pagination {
+    @apply flex space-x-2 absolute w-auto;
+  }
+  
+  .swiper-pagination-bullet {
+    @apply w-[10px] h-[10px] bg-white rounded-full;
+  }
+
+  .swiper-pagination-bullet-active {
+    @apply bg-[#ffffffd9];
+  }
+  .mySwiper2 .swiper-pagination-bullet ,.mySwiper4 .swiper-pagination-bullet{
+    @apply bg-[--main-color];
+  }
+  .mySwiper2 .swiper-pagination-bullet-active{
+    @apply w-[10px] h-[10px] bg-[--main-color] rounded-full
+  }
+  .mySwiper4 .swiper-slide-active{
+    @apply transition-all duration-300
+  }
+  .mySwiper4 .swiper-slide-active+ .swiper-slide{
+    @apply lg:-translate-y-10 lg:scale-110 lg:transition-all lg:duration-300
+  }
+
+  /* productions style */
+  .check-path {
+    stroke-dasharray: 40;
+    stroke-dashoffset: 40;
+    transition: stroke-dashoffset 0.3s ease 0.1s;
+  }
+  
+
+.ios-checkbox input:checked + .checkbox-wrapper .checkbox-bg {
+  @apply bg-[--main-color]
+}
+
+.ios-checkbox input:checked + .checkbox-wrapper .checkbox-icon {
+  transform: scale(1);
+}
+
+.ios-checkbox input:checked + .checkbox-wrapper .check-path {
+  stroke-dashoffset: 0;
+}
+
+/* Hover Effects */
+.ios-checkbox:hover .checkbox-wrapper {
+  transform: scale(1.05);
+}
+
+/* Active Animation */
+.ios-checkbox:active .checkbox-wrapper {
+  transform: scale(0.95);
+}
+
+
+/* Animation */
+@keyframes bounce {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.ios-checkbox input:checked + .checkbox-wrapper {
+  animation: bounce 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* .price::-webkit-outer-spin-button,.price::-webkit-inner-spin-button{
+  -webkit-appearance: none;
+  -moz-appearance:textfield;
+}
+.range-input input{
+  @apply pointer-events-none;
+  -webkit-appearance: none;
+  background: none;
+}
+.range-input input::-webkit-slider-thumb{
+  @apply h-4 w-4 rounded-full bg-[--main-color] pointer-events-auto;
+  -webkit-appearance: none;
+}
+.range-input input::-moz-range-thumb{
+  @apply h-4 w-4 rounded-full bg-[--main-color] pointer-events-auto border-none;
+  -moz-appearance: none;
+} */
+.range-slider input[type="number"]::-webkit-inner-spin-button{
+  appearance: none;
+}
+.range input::-webkit-slider-thumb {
+  @apply pointer-events-auto appearance-none w-4 h-4 bg-[--main-color] rounded-full cursor-pointer;
+
+}
+.range > input {
+            border: none;
+            outline: none;
+
+        }
+
+.range input {
+            grid-row: 2;
+            grid-column: 1;
+            pointer-events: none;
+            appearance: none;
+            background: transparent;
+        }
